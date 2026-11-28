@@ -1,5 +1,5 @@
 ## Hi!
-I’m Tasha, a Computer Science student who loves turning ideas into real, working tech projects. I enjoy building intelligent systems — from AI-powered applications to creative web platforms — and exploring how technology can solve real-world problems.
+I’m Tasha, a Computer Science graduate who loves turning ideas into real, working tech projects. I enjoy building intelligent systems — from AI-powered applications to creative web platforms — and exploring how technology can solve real-world problems.
 
 I’ve worked on projects like AI-based detection systems and interactive web applications, and I’m especially interested in machine learning, automation, and smart systems. I’m constantly learning, experimenting, and improving my skills to grow as a developer in the AI space.
 
