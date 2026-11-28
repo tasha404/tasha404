@@ -14,10 +14,10 @@ In my free time, I enjoy learning new technologies, refining my coding skills, a
 [![My Skills](https://skillicons.dev/icons?i=figma,flutter,androidstudio,notion,github,netlify,vercel,opencv,visualstudio,vscode)](https://skillicons.dev)
 
 ## IOT
-[![My Skills](https://skillicons.dev/icons?i=arduino,raspberrypi)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=arduino,esp32,raspberrypi)](https://skillicons.dev)
 
 ## Database
-[![My Skills](https://skillicons.dev/icons?i=firebase,mysql,sqlite)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=firebase,supabase,mysql,sqlite)](https://skillicons.dev)
 
 ## OS
-[![My Skills](https://skillicons.dev/icons?i=windows)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=windows,linux,ubuntu)](https://skillicons.dev)
