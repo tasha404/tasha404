@@ -8,7 +8,7 @@ Beyond coding, I enjoy creating aesthetically pleasing and user-friendly designs
 In my free time, I enjoy learning new technologies, refining my coding skills, and working on creative side projects. When I’m not in tech mode, you’ll probably find me watching League of Legends, reading on my Kindle, collecting smiskis or other collectables, or enjoying a good cup of strawberry buttercream latte ♡
 
 ## Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,cpp,python,dart,java,kotlin,php,react,nd)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,cpp,python,dart,swift,java,kotlin,php,react,nd)](https://skillicons.dev)
 
 ## Tools
 [![My Skills](https://skillicons.dev/icons?i=figma,flutter,androidstudio,notion,github,netlify,vercel,opencv,visualstudio,vscode)](https://skillicons.dev)
